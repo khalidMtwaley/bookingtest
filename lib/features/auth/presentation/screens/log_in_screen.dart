@@ -12,8 +12,12 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class LoginScreen extends StatelessWidget {
-  final emailController = TextEditingController();
-  final passwordController = TextEditingController();
+  final emailController = TextEditingController(
+    text: "khalid@test.com"
+  );
+  final passwordController = TextEditingController(
+    text: "12345678"
+  );
 
   LoginScreen({super.key});
 

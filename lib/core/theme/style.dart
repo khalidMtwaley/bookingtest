@@ -32,11 +32,11 @@ ThemeData appThemeData(BuildContext context) {
         ),
       ),
       appBarTheme: AppBarTheme(
-        color: AppColor.secondAppColor(context),
+        color: Colors.white,
         elevation: 0,
         centerTitle: true,
         titleTextStyle: AppTextStyle.appBarStyle(context),
-        foregroundColor: AppColor.appBarTextColor(context),
+        // foregroundColor: AppColor.appBarTextColor(context),
       ),
       scaffoldBackgroundColor: AppColor.scaffoldColor(context),
       fontFamily: context.fontFamily(),
