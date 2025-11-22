@@ -20,6 +20,7 @@ class _BusinessClassesScreenState extends State<BusinessClassesScreen> {
     super.initState();
     context.read<ClassesCubit>().loadClasses(widget.businessId);
   }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -47,6 +48,7 @@ class _BusinessClassesScreenState extends State<BusinessClassesScreen> {
 
               return Card(
                 child: ListTile(
+                  contentPadding: const EdgeInsets.all(16),
                   title: Text(classItem.title),
                   subtitle: Text(classItem.description),
                   trailing: Text("${classItem.price} Credits"),
@@ -54,7 +56,8 @@ class _BusinessClassesScreenState extends State<BusinessClassesScreen> {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
-                        builder: (_) => ClassDetailsScreen(classModel: classItem),
+                        builder: (_) =>
+                            ClassDetailsScreen(classModel: classItem),
                       ),
                     );
                   },

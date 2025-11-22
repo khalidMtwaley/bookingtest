@@ -12,12 +12,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class LoginScreen extends StatelessWidget {
-  final emailController = TextEditingController(
-    text: "khalid@test.com"
-  );
-  final passwordController = TextEditingController(
-    text: "12345678"
-  );
+  final emailController = TextEditingController(text: "khalid@test.com");
+  final passwordController = TextEditingController(text: "12345678");
 
   LoginScreen({super.key});
 
@@ -35,7 +31,10 @@ class LoginScreen extends StatelessWidget {
             if (user.role == "business") {
               Navigator.pushReplacementNamed(context, '/businessDashboard');
             } else {
-              Navigator.pushReplacementNamed(context, RoutesName.customerHomeScreen);
+              Navigator.pushReplacementNamed(
+                context,
+                RoutesName.customerHomeScreen,
+              );
             }
           }
 
@@ -51,14 +50,15 @@ class LoginScreen extends StatelessWidget {
             child: Padding(
               padding: EdgeInsets.all(20.w),
               child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-
+                // mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  30.verticalSpace,
+                  50.verticalSpace,
                   Text(
                     "Log In to Your Account",
                     style: AppTextStyle.text18SSecond(context),
                   ),
+                  50.verticalSpace,
+
                   CustomFormField(
                     controller: emailController,
                     keyboardType: TextInputType.emailAddress,
@@ -66,6 +66,7 @@ class LoginScreen extends StatelessWidget {
                         ValidationHelper().validateEmail(value),
                     hintText: "Email",
                   ),
+                  20.verticalSpace,
                   CustomFormField(
                     controller: passwordController,
                     hintText: "Password",
@@ -75,6 +76,7 @@ class LoginScreen extends StatelessWidget {
                   20.verticalSpace,
 
                   CustomButton(
+                    text: "Log In",
                     cubitState: state.loginState,
                     onPressed: () {
                       final email = emailController.text.trim();

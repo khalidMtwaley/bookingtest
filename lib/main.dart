@@ -34,7 +34,7 @@ void main() async {
       ],
       path: 'i18n',
       fallbackLocale: const Locale('ar'),
-      startLocale: const Locale('ar'),
+      startLocale: const Locale('en'),
       saveLocale: true,
       child: BlocProvider(
         create: (context) => AppThemeCubit()..initial(),

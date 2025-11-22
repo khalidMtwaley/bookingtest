@@ -22,6 +22,14 @@ class HiveMethods {
   static void updateCredits(int credits) {
     _box.put('credits', credits);
   }
+  // get business id
+  static String getBusinessId() {
+    return _box.get('businessId', defaultValue: '');
+  }
+  static void updateBusinessId(String businessId) {
+    _box.put('businessId', businessId);
+  }
+
   
   static void updateUserId(String userId) {
     _box.put('userId', userId);
