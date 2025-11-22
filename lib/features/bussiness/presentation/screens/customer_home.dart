@@ -3,7 +3,7 @@ import 'package:bookingtest/core/theme/app_colors.dart';
 import 'package:bookingtest/core/theme/app_text_style.dart';
 import 'package:bookingtest/features/bussiness/presentation/cubit/business_cubit.dart';
 import 'package:bookingtest/features/bussiness/presentation/cubit/business_states.dart';
-import 'package:bookingtest/features/bussiness/presentation/screens/google_map_screen.dart';
+import 'package:bookingtest/features/google_map/presentaion/screens/google_map_screen.dart';
 import 'package:bookingtest/features/classes/presentation/screens/bussiness_calasses_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';

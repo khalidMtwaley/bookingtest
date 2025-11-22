@@ -1,5 +1,5 @@
 class EndPoints {
-
+// mock Api only allows 2 end points per account so i used 2 gmail accounts
   static const String baseUrlUsers =
       'https://691cdcfe3aaeed735c926788.mockapi.io/test/api';
   static const String businesses = '/business';
